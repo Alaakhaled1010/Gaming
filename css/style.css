@@ -1,0 +1,181 @@
+body {
+      height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.815)),url(../img/Dragonstar_Arena_Elder_Scrolls_Online-2060x1159.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.navbar {
+        background: rgba(0, 0, 0, 0.603);
+
+    border-radius: 50px;
+    margin-top: 40px;
+    margin-bottom: 100px;
+   
+}
+.navbar-brand  {
+    color:#E15E8D;
+          font-size: 40px;
+    line-height: 25px;
+    margin: 0px;
+    padding: 18px 0px;
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 900;
+
+}
+.navbar-brand:hover {
+    color:#8e8bca ;
+}
+
+
+
+.nav-link {
+    color:#8e8bca;
+          font-size: 21px;
+          font-weight: 500;
+            font-family: "Playfair Display", serif;
+}
+.nav-link:hover {
+    color:#E15E8D ;
+}
+
+
+
+#header .title {
+    color: linear-gradient(#FF561A,#F099C5,#D83DB6,#270C6A);
+    font-size: 70px;
+    margin-block: 80px;
+
+}
+#header .title .w {
+    color: #F099C5;
+}
+
+#header .title .t {
+    color: #E15E8D;
+}
+
+
+
+#header .title .o {
+    color: #8e8bca;
+}
+
+#header .title .g {
+    color: #C2469F;
+}
+
+
+
+
+.card img {
+
+     width: 100%;
+    height: 200px;
+    border-radius: 50px;
+}
+
+
+.card {
+    background:linear-gradient(#48A4CA,#54719F,#8C79BC);
+    border-radius: 50px;
+        transition: all 0.4s ease;   
+
+}
+
+.card:hover { 
+    transform: translateY(-40px);
+}
+
+.card-body p {
+color: #270C6A;
+
+  font-size: 19px;
+          font-weight: 500;
+            font-family: "Playfair Display", serif;
+
+}
+
+.card-body .card-text {
+    color: #200f49;
+}
+.btn {
+    background-color: #e7739ed0;
+    border-radius: 50px;
+    color: #200f49;
+}
+
+.btn:hover {
+    background-color: #db70bd;
+}
+
+
+
+
+
+#details img {
+    width: 700px;
+    
+    margin-inline: 200px;
+    border-radius: 40px;
+    margin-top: 50px;
+}
+
+#details {
+    display: none;
+
+    height: 100vh;
+        /* background: linear-gradient(rgba(0, 0, 0, 0.767)),url(../img/planet-landscape-astronomy-universe_53876-216894.jpg); */
+
+         background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#details p .title  {
+    
+    color: #db70bd;
+       font-size: 30px;
+    line-height: 25px;
+    margin: 0px;
+    padding: 18px 0px;
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 500;
+}
+
+#details p {
+color: #54719F;
+ font-size: 25px;
+    line-height: 40px;
+    margin: 0px;
+    padding: 18px 0px;
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+}
+
+button {
+    color: #270C6A;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
